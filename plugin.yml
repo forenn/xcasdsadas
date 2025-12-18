@@ -1,0 +1,10 @@
+main: "cc.dreamcode.witch.WitchPlugin"
+version: "1.0.5"
+name: "Dream-Witch"
+description: "Dream-Witch plugin written by dreamcode.cc"
+website: "https://dreamcode.cc"
+author: "Sebt"
+api-version: 1.13
+softdepend:
+  - FunnyGuilds
+  - Vault
